@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service · Elmridge Flour Press</title>
+  <!-- unique typography: Inter + Lora (serif for headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Lora:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fbf7f0;
+      color: #1f2a2f;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+
+    .site-wrapper {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.03);
+      padding: 0 2.5rem 3rem;
+      border-radius: 0 0 48px 48px;
+    }
+
+    /* header / navigation */
+    .header-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0 1.5rem;
+      border-bottom: 1px solid #e7ded2;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: 'Lora', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #2f3e3c;
+    }
+    .brand span {
+      background: #d9c8b2;
+      padding: 0.1rem 0.6rem;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 400;
+      margin-left: 0.3rem;
+      color: #1f2a2f;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #2a3a3a;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #b48b6e;
+      color: #1b2a26;
+    }
+
+    .section-title {
+      font-family: 'Lora', serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin: 3rem 0 1.2rem;
+      letter-spacing: -0.01em;
+      color: #1d2c2a;
+      border-left: 6px solid #b48b6e;
+      padding-left: 1.2rem;
+    }
+
+    /* terms content */
+    .terms-content {
+      max-width: 900px;
+    }
+    .terms-content h2 {
+      font-family: 'Lora', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin: 2.5rem 0 0.8rem;
+      color: #1d2c2a;
+    }
+    .terms-content h3 {
+      font-family: 'Lora', serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin: 1.8rem 0 0.5rem;
+      color: #2a3f3a;
+    }
+    .terms-content p {
+      margin-bottom: 1.2rem;
+      color: #2f3f3b;
+      font-size: 1.05rem;
+    }
+    .terms-content ul, .terms-content ol {
+      margin: 0.8rem 0 1.8rem 1.8rem;
+      color: #2f3f3b;
+    }
+    .terms-content li {
+      margin-bottom: 0.4rem;
+    }
+    .terms-content .highlight-box {
+      background: #f4ede4;
+      padding: 1.5rem 2rem;
+      border-radius: 32px;
+      margin: 2rem 0;
+      border-left: 4px solid #b48b6e;
+    }
+    .terms-content .highlight-box p {
+      margin-bottom: 0.3rem;
+    }
+    .terms-meta {
+      font-size: 0.95rem;
+      color: #5f6e68;
+      border-top: 1px solid #e7ddd0;
+      padding-top: 1.5rem;
+      margin-top: 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .newsletter-box {
+      background: #e7ddd0;
+      border-radius: 40px;
+      padding: 2.2rem 2.8rem;
+      margin: 3rem 0 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .newsletter-box h3 {
+      font-family: 'Lora', serif;
+      font-size: 1.8rem;
+      font-weight: 500;
+    }
+    .newsletter-box p {
+      color: #2f403b;
+    }
+    .newsletter-input {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+    }
+    .newsletter-input input {
+      padding: 0.8rem 1.2rem;
+      border-radius: 60px;
+      border: none;
+      min-width: 220px;
+      background: #fcf9f5;
+    }
+    .newsletter-input button {
+      background: #1d2c2a;
+      border: none;
+      padding: 0 1.8rem;
+      border-radius: 60px;
+      color: white;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .footer {
+      margin-top: 3.5rem;
+      border-top: 1px solid #e7ddd0;
+      padding: 2.5rem 0 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3a4a45;
+      font-size: 0.9rem;
+    }
+    .footer a {
+      color: #1d2c2a;
+      text-decoration: none;
+      border-bottom: 1px dotted #b48b6e;
+    }
+
+    @media (max-width: 780px) {
+      .site-wrapper { padding: 0 1.2rem 2rem; }
+      .header-nav { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 1rem; }
+      .newsletter-box { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .terms-content ul, .terms-content ol { margin-left: 1.2rem; }
+    }
+    @media (max-width: 500px) {
+      .header-nav { flex-direction: column; align-items: start; gap: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="site-wrapper">
+
+  <!-- header -->
+  <header class="header-nav">
+    <div class="brand">Elmridge Flour Press <span>· terms</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html" style="border-bottom-color: #b48b6e;">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </header>
+
+  <!-- terms hero -->
+  <section style="padding: 1.2rem 0 0.5rem;">
+    <h1 style="font-family: 'Lora', serif; font-size: 2.8rem; font-weight: 600; color: #1d2c2a; letter-spacing: -0.02em;">Terms of service</h1>
+    <p style="font-size: 1.15rem; color: #3f4e4b; max-width: 80%; margin: 0.6rem 0 1.2rem;">These terms govern your use of Elmridge Flour Press. By accessing our content, you agree to the following.</p>
+  </section>
+
+  <!-- terms content -->
+  <div class="terms-content">
+
+    <div class="highlight-box">
+      <p><strong>Last updated:</strong> 30 June 2026</p>
+      <p>This is a living document — we will notify you of any material changes via email or site notice.</p>
+    </div>
+
+    <h2>1. Acceptance of terms</h2>
+    <p>By using the Elmridge Flour Press website (“we”, “our”, “us”), you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any part of these terms, you must not use our website or services.</p>
+
+    <h2>2. Use of content</h2>
+    <p>All recipes, articles, videos, and other materials published on Elmridge Flour Press are for informational and educational purposes only. You may:</p>
+    <ul>
+      <li>Read, print, and share individual recipes for personal, non‑commercial use.</li>
+      <li>Link to our content, provided you give proper attribution and do not imply endorsement.</li>
+    </ul>
+    <p>You may <strong>not</strong> republish, sell, or distribute our content in any form without prior written permission. For commercial licensing, please <a href="contact.html" style="color:#b48b6e; text-decoration:underline;">contact us</a>.</p>
+
+    <h2>3. User contributions</h2>
+    <p>If you submit comments, reviews, or other content (“User Content”) to our website, you grant us a worldwide, non‑exclusive, royalty‑free license to use, reproduce, and adapt that content for any purpose. You represent that you have the rights to the content you submit and that it does not infringe any third‑party rights.</p>
+    <p>We reserve the right to moderate, edit, or remove User Content that we deem inappropriate, offensive, or irrelevant.</p>
+
+    <h2>4. Accuracy and liability</h2>
+    <p>We strive to provide accurate, up‑to‑date information, but we do not warrant that any content is error‑free or complete. Baking results can vary based on ingredients, equipment, and technique — we are not liable for any outcomes from following our recipes or instructions.</p>
+    <p>All content is provided “as is” without any warranties, express or implied. To the fullest extent permitted by law, Elmridge Flour Press disclaims all liability for any direct, indirect, or consequential damages arising from your use of our website.</p>
+
+    <h2>5. Links to third‑party sites</h2>
+    <p>Our website may contain links to third‑party websites or services. We do not endorse or assume any responsibility for the content, privacy policies, or practices of any third‑party sites. You access them at your own risk.</p>
+
+    <h2>6. Intellectual property</h2>
+    <p>All original content on Elmridge Flour Press — including text, graphics, logos, and videos — is the intellectual property of Elmridge Flour Press or our contributors. Unauthorized use may violate copyright, trademark, and other laws.</p>
+
+    <h2>7. Termination</h2>
+    <p>We reserve the right to terminate or restrict your access to the website at any time, without notice, for any conduct that we believe violates these terms or is harmful to our community.</p>
+
+    <h2>8. Governing law</h2>
+    <p>These terms shall be governed by and construed in accordance with the laws of the state of Oregon, without regard to its conflict of law provisions. Any legal action arising from these terms shall be brought in the courts of Multnomah County, Oregon.</p>
+
+    <h2>9. Changes to these terms</h2>
+    <p>We may update these Terms of Service from time to time. We will notify you of significant changes by posting a notice on our website or via email. Your continued use of the site after changes are posted constitutes your acceptance of the revised terms.</p>
+
+    <div class="terms-meta">
+      <span>Elmridge Flour Press · 2026</span>
+      <span>Questions? <a href="contact.html" style="color:#1d2c2a; border-bottom:1px dotted #b48b6e;">Reach out</a></span>
+    </div>
+  </div>
+
+  <!-- newsletter -->
+  <div class="newsletter-box">
+    <div>
+      <h3>Receive the weekly bake letter</h3>
+      <p>New recipes, fermentation insights, and baking science — free.</p>
+    </div>
+    <div class="newsletter-input">
+      <input type="email" placeholder="your email" aria-label="email for newsletter">
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Elmridge Flour Press · <a href="contact.html">contact</a> · <a href="privacy.html">privacy</a></div>
+    <div>crafted by bakers, for bakers</div>
+  </footer>
+
+</div>
+<!-- end site-wrapper -->
+</body>
+</html>

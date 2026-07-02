@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact · Elmridge Flour Press</title>
+  <!-- same typography: Inter + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Lora:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #fbf7f0;
+      color: #1f2a2f;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+
+    .site-wrapper {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.03);
+      padding: 0 2.5rem 3rem;
+      border-radius: 0 0 48px 48px;
+    }
+
+    /* header / navigation */
+    .header-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0 1.5rem;
+      border-bottom: 1px solid #e7ded2;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: 'Lora', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #2f3e3c;
+    }
+    .brand span {
+      background: #d9c8b2;
+      padding: 0.1rem 0.6rem;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 400;
+      margin-left: 0.3rem;
+      color: #1f2a2f;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #2a3a3a;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #b48b6e;
+      color: #1b2a26;
+    }
+
+    /* hero / page title */
+    .page-hero {
+      padding: 2.5rem 0 2rem;
+      border-bottom: 2px solid #ece3d7;
+    }
+    .page-hero h1 {
+      font-family: 'Lora', serif;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #1d2c2a;
+      letter-spacing: -0.02em;
+    }
+    .page-hero .subhead {
+      font-size: 1.15rem;
+      color: #3f4e4b;
+      max-width: 70%;
+      margin-top: 0.4rem;
+    }
+
+    /* contact grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin: 2.5rem 0 2rem;
+    }
+
+    .contact-info h2 {
+      font-family: 'Lora', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #1d2c2a;
+      margin-bottom: 0.8rem;
+    }
+    .contact-info p {
+      color: #3f4e4b;
+      margin-bottom: 1.5rem;
+    }
+    .contact-detail {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .contact-detail .item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .contact-detail .item span:first-child {
+      font-weight: 600;
+      color: #1d2c2a;
+      min-width: 70px;
+    }
+    .contact-detail .item a {
+      color: #1d2c2a;
+      text-decoration: none;
+      border-bottom: 1px dotted #b48b6e;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+    .social-links a {
+      background: #ece3d7;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 500;
+      color: #1f2f2b;
+      font-size: 0.9rem;
+      transition: 0.2s;
+    }
+    .social-links a:hover {
+      background: #d9c8b2;
+    }
+
+    /* form */
+    .contact-form {
+      background: #fcf9f5;
+      border-radius: 28px;
+      padding: 2rem 2.2rem;
+      border: 1px solid #ede6db;
+    }
+    .contact-form h3 {
+      font-family: 'Lora', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+    .contact-form .form-sub {
+      color: #4f5f5b;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+    .form-group label {
+      font-weight: 500;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 0.2rem;
+      color: #1d2c2a;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.7rem 1rem;
+      border-radius: 30px;
+      border: 1px solid #e7ddd0;
+      background: #ffffff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      transition: 0.2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #b48b6e;
+      box-shadow: 0 0 0 2px #b48b6e20;
+    }
+    .form-group textarea {
+      border-radius: 20px;
+      resize: vertical;
+      min-height: 110px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .submit-btn {
+      background: #1d2c2a;
+      border: none;
+      padding: 0.8rem 2.2rem;
+      border-radius: 60px;
+      color: white;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      margin-top: 0.5rem;
+    }
+    .submit-btn:hover {
+      background: #2f4843;
+    }
+
+    /* FAQ section (compact) */
+    .faq-section {
+      margin: 3rem 0 1.5rem;
+    }
+    .faq-section h2 {
+      font-family: 'Lora', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      border-left: 6px solid #b48b6e;
+      padding-left: 1.2rem;
+      margin-bottom: 1.2rem;
+      color: #1d2c2a;
+    }
+    .faq-item {
+      border-bottom: 1px solid #e7ddd0;
+      padding: 1rem 0;
+    }
+    .faq-item strong {
+      font-family: 'Lora', serif;
+      font-size: 1.05rem;
+      display: block;
+    }
+    .faq-item p {
+      margin-top: 0.2rem;
+      color: #3f4e4b;
+      max-width: 85%;
+    }
+
+    /* footer */
+    .footer {
+      margin-top: 3rem;
+      border-top: 1px solid #e7ddd0;
+      padding: 2.5rem 0 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3a4a45;
+      font-size: 0.9rem;
+    }
+    .footer a {
+      color: #1d2c2a;
+      text-decoration: none;
+      border-bottom: 1px dotted #b48b6e;
+    }
+
+    @media (max-width: 780px) {
+      .site-wrapper { padding: 0 1.2rem 2rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .page-hero .subhead { max-width: 100%; }
+      .form-row { grid-template-columns: 1fr; }
+      .header-nav { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 1rem; }
+    }
+    @media (max-width: 500px) {
+      .contact-form { padding: 1.5rem; }
+    }
+
+    .badge {
+      background: #d9c8b2;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+<div class="site-wrapper">
+
+  <!-- header (exactly as main page) -->
+  <header class="header-nav">
+    <div class="brand">Elmridge Flour Press <span>·</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" style="border-bottom-color: #b48b6e;">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </header>
+
+  <!-- page title -->
+  <section class="page-hero">
+    <h1>Get in touch</h1>
+    <div class="subhead">We’d love to hear from you — whether it’s a baking question, a recipe suggestion, or a collaboration idea.</div>
+  </section>
+
+  <!-- CONTACT GRID: info + form -->
+  <div class="contact-grid">
+    <!-- left: contact info -->
+    <div class="contact-info">
+      <h2>Say hello</h2>
+      <p>Our editorial team is made of bakers, writers, and flour enthusiasts. We reply to most inquiries within 24 hours.</p>
+      <div class="contact-detail">
+        <div class="item"><span>✉️ Email</span> <a href="mailto:hello@elmridgeflourpress.com">hello@elmridgeflourpress.com</a></div>
+        <div class="item"><span>📞 Phone</span> <a href="tel:+15551234567">+1 (555) 123‑4567</a></div>
+        <div class="item"><span>📍 Address</span> <span>12 Mill Lane, Elmridge, VT 05401</span></div>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <span class="badge">response within 1‑2 days</span>
+        <span class="badge" style="margin-left: 0.5rem;">baking experts</span>
+      </div>
+      <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">Newsletter</a>
+      </div>
+    </div>
+
+    <!-- right: contact form -->
+    <div class="contact-form">
+      <h3>Send a message</h3>
+      <div class="form-sub">We’ll get back to you as soon as possible.</div>
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="e.g. Jane Baker">
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="jane@example.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject">
+            <option>General inquiry</option>
+            <option>Recipe question</option>
+            <option>Collaboration / press</option>
+            <option>Technical baking support</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell us about your baking project, question, or idea..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send message</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FAQ section (contact related) -->
+  <div class="faq-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-item">
+      <strong>Do you accept guest recipes or articles?</strong>
+      <p>Yes — we love featuring community bakers. Please send a brief pitch to our editorial team via the form above.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How quickly do you reply to technical baking questions?</strong>
+      <p>We aim for 24‑48 hours. For urgent dough emergencies, check our troubleshooting guides first.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Can I request a specific flour or ingredient analysis?</strong>
+      <p>Absolutely. We regularly test flours and ingredients; your suggestion may become our next deep‑dive.</p>
+    </div>
+  </div>
+
+  <!-- simple newsletter (kept consistent) -->
+  <div style="background: #f4ede4; border-radius: 40px; padding: 1.8rem 2.2rem; margin: 2rem 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+    <div>
+      <h3 style="font-family: 'Lora', serif; font-size: 1.5rem; font-weight: 500;">Get the weekly bake letter</h3>
+      <p style="color: #2f403b;">New recipes, fermentation insights, and baking science.</p>
+    </div>
+    <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+      <input type="email" placeholder="your email" style="padding: 0.7rem 1.2rem; border-radius: 60px; border: none; min-width: 200px; background: #fcf9f5;">
+      <button style="background: #1d2c2a; border: none; padding: 0 1.8rem; border-radius: 60px; color: white; font-weight: 500; cursor: pointer;">Subscribe</button>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Elmridge Flour Press · <a href="contact.html">contact</a> · <a href="#">privacy</a></div>
+    <div>crafted by bakers, for bakers</div>
+  </footer>
+
+</div>
+</body>
+</html>

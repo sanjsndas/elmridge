@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cookies Policy · Elmridge Flour Press</title>
+  <!-- same typography: Inter + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Lora:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #fbf7f0;
+      color: #1f2a2f;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+
+    .site-wrapper {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.03);
+      padding: 0 2.5rem 3rem;
+      border-radius: 0 0 48px 48px;
+    }
+
+    /* header / navigation */
+    .header-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0 1.5rem;
+      border-bottom: 1px solid #e7ded2;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: 'Lora', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #2f3e3c;
+    }
+    .brand span {
+      background: #d9c8b2;
+      padding: 0.1rem 0.6rem;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 400;
+      margin-left: 0.3rem;
+      color: #1f2a2f;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #2a3a3a;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #b48b6e;
+      color: #1b2a26;
+    }
+
+    /* page hero */
+    .page-hero {
+      padding: 2.5rem 0 2rem;
+      border-bottom: 2px solid #ece3d7;
+    }
+    .page-hero h1 {
+      font-family: 'Lora', serif;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #1d2c2a;
+      letter-spacing: -0.02em;
+    }
+    .page-hero .subhead {
+      font-size: 1.15rem;
+      color: #3f4e4b;
+      max-width: 70%;
+      margin-top: 0.4rem;
+    }
+
+    /* cookies content */
+    .cookies-content {
+      margin: 2.5rem 0 2rem;
+    }
+    .cookies-content h2 {
+      font-family: 'Lora', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #1d2c2a;
+      margin: 2rem 0 0.5rem;
+      border-left: 6px solid #b48b6e;
+      padding-left: 1.2rem;
+    }
+    .cookies-content h2:first-of-type {
+      margin-top: 0;
+    }
+    .cookies-content p {
+      color: #2f403b;
+      margin-bottom: 1.2rem;
+      max-width: 85%;
+    }
+    .cookies-content ul {
+      margin: 0.5rem 0 1.5rem 1.8rem;
+      color: #2f403b;
+    }
+    .cookies-content li {
+      margin-bottom: 0.4rem;
+    }
+    .cookies-content .highlight-box {
+      background: #fcf9f5;
+      border-radius: 24px;
+      padding: 1.8rem 2rem;
+      border: 1px solid #ede6db;
+      margin: 1.8rem 0;
+    }
+    .cookies-content .highlight-box p:last-child {
+      margin-bottom: 0;
+    }
+    .badge {
+      background: #d9c8b2;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0 2rem;
+      font-size: 0.95rem;
+    }
+    .cookie-table th {
+      text-align: left;
+      padding: 0.7rem 0.5rem 0.7rem 0;
+      border-bottom: 2px solid #d9c8b2;
+      font-weight: 600;
+      color: #1d2c2a;
+    }
+    .cookie-table td {
+      padding: 0.7rem 0.5rem 0.7rem 0;
+      border-bottom: 1px solid #e7ddd0;
+      color: #2f403b;
+    }
+    .cookie-table tr:last-child td {
+      border-bottom: none;
+    }
+    .cookie-table .highlight {
+      background: #fcf9f5;
+    }
+
+    /* footer */
+    .footer {
+      margin-top: 3rem;
+      border-top: 1px solid #e7ddd0;
+      padding: 2.5rem 0 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3a4a45;
+      font-size: 0.9rem;
+    }
+    .footer a {
+      color: #1d2c2a;
+      text-decoration: none;
+      border-bottom: 1px dotted #b48b6e;
+    }
+
+    @media (max-width: 780px) {
+      .site-wrapper { padding: 0 1.2rem 2rem; }
+      .page-hero .subhead { max-width: 100%; }
+      .cookies-content p { max-width: 100%; }
+      .header-nav { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 1rem; }
+      .cookie-table { font-size: 0.85rem; }
+      .cookie-table th, .cookie-table td { padding: 0.5rem 0.3rem 0.5rem 0; }
+    }
+    @media (max-width: 500px) {
+      .cookies-content .highlight-box { padding: 1.2rem; }
+      .cookie-table { font-size: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="site-wrapper">
+
+  <!-- header (consistent with privacy page) -->
+  <header class="header-nav">
+    <div class="brand">Elmridge Flour Press <span>·</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html" style="border-bottom-color: #b48b6e;">Cookies Policy</a>
+    </div>
+  </header>
+
+  <!-- page title -->
+  <section class="page-hero">
+    <h1>Cookies Policy</h1>
+    <div class="subhead">We use cookies like we use flour — carefully, and only what’s needed. Here’s everything you need to know.</div>
+  </section>
+
+  <!-- cookies policy content -->
+  <div class="cookies-content">
+
+    <h2>What are cookies?</h2>
+    <p>Cookies are small text files that websites place on your device to help remember your preferences, understand how you interact with the site, and improve your experience. Think of them as tiny baking assistants — they make everything run more smoothly.</p>
+
+    <h2>How we use cookies</h2>
+    <p>We keep things light. Our cookies fall into three categories:</p>
+    <ul>
+      <li><strong>Essential:</strong> These are necessary for the site to function — like remembering your cookie preferences (yes, meta).</li>
+      <li><strong>Analytics:</strong> We use anonymized data to count visits and see which pages are most popular. This helps us bake better content.</li>
+      <li><strong>Preference:</strong> If you tell us you like rye bread, we won’t forget — these cookies remember your settings.</li>
+    </ul>
+
+    <div class="highlight-box">
+      <p><span class="badge">🍪 our cookie philosophy</span></p>
+      <p style="margin-top: 0.8rem; font-weight: 500;">No tracking across the web, no selling data, no creepy ads. Just simple, honest cookies that respect your privacy.</p>
+    </div>
+
+    <h2>Cookies we use</h2>
+    <p>Here’s the full list of cookies on Elmridge Flour Press. We’ve kept them to a minimum — because we believe in quality over quantity.</p>
+
+    <table class="cookie-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Purpose</th>
+          <th>Duration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>cookie_consent</code></td>
+          <td>Remembers your cookie preference (essential)</td>
+          <td>1 year</td>
+        </tr>
+        <tr>
+          <td><code>session_id</code></td>
+          <td>Maintains your browsing session (essential)</td>
+          <td>Session</td>
+        </tr>
+        <tr>
+          <td><code>_ga</code> (Google Analytics)</td>
+          <td>Anonymized page view tracking (analytics)</td>
+          <td>2 years</td>
+        </tr>
+        <tr>
+          <td><code>_gid</code> (Google Analytics)</td>
+          <td>Anonymized visitor counting (analytics)</td>
+          <td>24 hours</td>
+        </tr>
+        <tr>
+          <td><code>pref_rye</code> (example)</td>
+          <td>Remembers your favorite grain (preference)</td>
+          <td>6 months</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Your choices</h2>
+    <p>You’re in control. You can manage or delete cookies at any time through your browser settings. Most browsers allow you to block third-party cookies, clear existing ones, or set preferences for specific sites.</p>
+    <p>If you disable essential cookies, some parts of the site may not work as expected (like our weekly bake letter sign-up). But we’ll always give you a clear choice.</p>
+
+    <h2>Third-party cookies</h2>
+    <p>We use Google Analytics for aggregated, anonymous statistics. Google may set its own cookies, but we do not share any personal data with them. You can learn more about <a href="https://policies.google.com/privacy" target="_blank" style="color: #1d2c2a; border-bottom: 1px dotted #b48b6e;">Google’s privacy practices here</a>.</p>
+
+    <h2>Updates to this policy</h2>
+    <p>We may update this cookies policy to reflect changes in technology or regulations. The latest version will always be available on this page, with the effective date below.</p>
+    <p style="color: #4f5f5b; font-size: 0.95rem; border-top: 1px solid #e7ddd0; padding-top: 1rem; margin-top: 1rem;"><strong>Effective date:</strong> 30 June 2026</p>
+
+    <!-- simple cookie preference toggle (visual only) -->
+    <div style="background: #f4ede4; border-radius: 32px; padding: 1.8rem 2rem; margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;">
+      <div>
+        <h3 style="font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 500;">🍪 Manage your cookie preferences</h3>
+        <p style="color: #2f403b; font-size: 0.95rem;">Choose which cookies you’re comfortable with.</p>
+      </div>
+      <div style="display: flex; gap: 1.2rem; flex-wrap: wrap; margin-top: 0.5rem;">
+        <label style="display: flex; align-items: center; gap: 0.4rem; font-size: 0.95rem;">
+          <input type="checkbox" checked disabled /> Essential
+        </label>
+        <label style="display: flex; align-items: center; gap: 0.4rem; font-size: 0.95rem;">
+          <input type="checkbox" checked /> Analytics
+        </label>
+        <label style="display: flex; align-items: center; gap: 0.4rem; font-size: 0.95rem;">
+          <input type="checkbox" /> Preferences
+        </label>
+        <button style="background: #1d2c2a; border: none; padding: 0.4rem 1.4rem; border-radius: 60px; color: white; font-weight: 500; cursor: pointer; font-size: 0.9rem;">Save settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- newsletter (consistent) -->
+  <div style="background: #f4ede4; border-radius: 40px; padding: 1.8rem 2.2rem; margin: 2rem 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+    <div>
+      <h3 style="font-family: 'Lora', serif; font-size: 1.5rem; font-weight: 500;">Get the weekly bake letter</h3>
+      <p style="color: #2f403b;">New recipes, fermentation insights, and baking science.</p>
+    </div>
+    <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+      <input type="email" placeholder="your email" style="padding: 0.7rem 1.2rem; border-radius: 60px; border: none; min-width: 200px; background: #fcf9f5;">
+      <button style="background: #1d2c2a; border: none; padding: 0 1.8rem; border-radius: 60px; color: white; font-weight: 500; cursor: pointer;">Subscribe</button>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Elmridge Flour Press · <a href="contact.html">contact</a> · <a href="privacy.html">privacy</a></div>
+    <div>crafted by bakers, for bakers</div>
+  </footer>
+
+</div>
+</body>
+</html>
